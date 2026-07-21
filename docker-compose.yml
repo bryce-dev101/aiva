@@ -1,0 +1,17 @@
+services:
+  hub:
+    build: ./services/hub
+    environment:
+      AIVA_HUB_URL: http://0.0.0.0:5070
+      AIVA_AGENT_URL: http://agent:5080
+      AIVA_DATABASE_PATH: /data/aiva.db
+    ports: ["127.0.0.1:5070:5070"]
+    volumes: ["./data:/data"]
+    depends_on: [agent]
+  agent:
+    build: ./services/agent
+    ports: ["127.0.0.1:5080:5080"]
+  voice:
+    build: ./services/voice
+    ports: ["127.0.0.1:5090:5090"]
+

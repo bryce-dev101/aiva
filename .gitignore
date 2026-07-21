@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.cache/
+*.pyc
+node_modules/
+dist/
+target/
+bin/
+obj/
+data/*
+!data/.gitkeep
+*.db
+*.db-shm
+*.db-wal

@@ -1,0 +1,2 @@
+<Project Sdk="Microsoft.NET.Sdk.Web"><PropertyGroup><TargetFramework>net9.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup><ItemGroup><PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.7" /></ItemGroup><ItemGroup><ProjectReference Include="..\Aiva.Hub.Application\Aiva.Hub.Application.csproj" /><ProjectReference Include="..\Aiva.Hub.Domain\Aiva.Hub.Domain.csproj" /><ProjectReference Include="..\Aiva.Hub.Infrastructure\Aiva.Hub.Infrastructure.csproj" /></ItemGroup></Project>
+
